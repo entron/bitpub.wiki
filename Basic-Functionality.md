@@ -19,6 +19,6 @@ The following are the functions bitpub is expected to provide. If we realize lat
 
 ### Private message
 Private message can only be seen by selected users. We do not intend to support this kind of message at the moment (and maybe forever). The reasons are:
-* This kind of message has complete ZERO potential value to the whole network
+* This kind of message has complete ZERO potential value to the whole public bitpub network.
 * With email, telephone and many other communication methods people can easily realize this function well. There is no advantage to use p2p network.
 * If one really wants to use a bitpub like p2p network for sending private messages. One can fork the bitpub protocol and add private message functionality and form a separate p2p network. Private messages are any way decoupled to the public network, so it does not make any difference to bitpub.
