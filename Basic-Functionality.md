@@ -26,3 +26,11 @@ Private message can only be seen by selected users. We do not intend to support 
 ## Reply to a message
 1. The label of the parent message should be contained in the replied message so that one can easily trace up.
 2. It should be possible to search replies to a certain message. TODO: the final implementation of this function should make sure that spam reply will be irrelevant and have not threat to the usability and the bitpub network while "good" reply has the possibility to be seen without too much effort. 
+
+
+## Up vote and down vote
+1. Up vote is not the same as "like" but to increase the possibility of a message be seen while down vote do the opposite.
+2. Implementation should make sure the spam vote is irrelevant.
+3. There are two special kinds of up vote:
+ * _Repost_ will up vote and let followers see the message.
+ * _Save_ will up vote and save the message until deleted manually. This means: First, even no online user has this message cached you can still have it, forever. Second, as long as you are online you can always transfer this message to others.   
