@@ -22,3 +22,7 @@ Private message can only be seen by selected users. We do not intend to support 
 * This kind of message has complete ZERO potential value to the whole public bitpub network.
 * With email, telephone and many other communication methods people can easily realize this function well. There is no advantage to use p2p network.
 * If one really wants to use a bitpub like p2p network for sending private messages. One can fork the bitpub protocol and add private message functionality and form a separate p2p network. Private messages are any way decoupled to the public network, so it does not make any difference to bitpub.
+
+## Reply to a message
+1. The label of the parent message should be contained in the replied message so that one can easily trace up.
+2. It should be possible to search replies to a certain message. TODO: the final implementation of this function should make sure that spam reply will be irrelevant and have not threat to the usability and the bitpub network while "good" reply has the possibility to be seen without too much effort. 
