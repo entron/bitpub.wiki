@@ -1,1 +1,1 @@
-Welcome to the bitpub wiki!
+[Basic Functionality](https://github.com/gernd/bitpub/wiki/Basic-Functionality)
