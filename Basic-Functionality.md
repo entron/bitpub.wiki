@@ -4,7 +4,8 @@ The following are the functions bitpub is expected to provide. If we realize lat
 
 ### Create, change and delete
 1. All user can create a new message, and later change or delete the message.
-2. Edit history is kept and can be viewed by everyone.
+2. Edit history is kept and can be viewed by everyone. The reason we do not put any restriction is because a follower can keep an eye on the user all the time and save all version of the message anyway.
+3. Deleted message will be removed from users publication list. However, same reason as above it will not be removed from the follower's device automatically. Therefore, one should think twice before publish anything just like in real life.
 
 ### Authorship
 1. Message must contain verifiable authorship information.
@@ -15,5 +16,9 @@ The following are the functions bitpub is expected to provide. If we realize lat
 
 ### Notification
 1. Followers will be updated when new message is published by the user of an existing message is updated.
-2. TODO: what about deleted message?
 
+### Private message
+Private message can only be seen by selected users. We do not intend to support this kind of message at the moment (and maybe forever). The reasons are:
+* This kind of message has complete ZERO potential value to the whole network
+* With email, telephone and many other communication methods people can easily realize this function well. There is no advantage to use p2p network.
+* If one really wants to use a bitpub like p2p network for sending private messages. One can fork the bitpub protocol and add private message functionality and form a separate p2p network. Private messages are any way decoupled to the public network, so it does not make any difference to bitpub.
