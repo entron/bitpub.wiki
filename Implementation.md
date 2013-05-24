@@ -1,0 +1,1 @@
+Bitpub in its core is a distributed hash table (DHT). There are already a few widely used DHT protocols. However we have not found any protocols using social network structure to optimize and enhance the DHT. We will explore in this direction.
