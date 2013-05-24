@@ -2,8 +2,7 @@ Note that bitpub is still in the initial planning stage. Everything here is not 
 
 [Basic Functionality](https://github.com/gernd/bitpub/wiki/Basic-Functionality)
 
-p2p Realization
+[Implementation](https://github.com/gernd/bitpub/wiki/Implementation)
 
 Legal Considerations
 
-Misc  
