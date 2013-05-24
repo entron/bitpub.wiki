@@ -6,4 +6,6 @@ Note that bitpub is still in the initial planning stage. Everything here is not 
 
 [Implementation](https://github.com/gernd/bitpub/wiki/Implementation)
 
+[Related Projects and Technologies](https://github.com/gernd/bitpub/wiki/Related-Projects-and-Technologies)
+
 Legal Considerations
