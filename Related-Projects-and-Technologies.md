@@ -8,5 +8,6 @@
 
 [RetroShare](http://retroshare.sourceforge.net/)
 
+[IRIS](http://iris.csail.mit.edu/)
 
 ## Technologies
