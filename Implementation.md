@@ -37,3 +37,4 @@ If the drop is a revision to a previous drop then the following fields are manda
 "previous version" 
 "first version" 
 
+If the drop cites or mentions other drops the IDs of those drops should listed as "reference" type.
