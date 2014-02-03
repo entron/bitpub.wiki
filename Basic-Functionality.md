@@ -11,6 +11,9 @@ The following are the functions bitpub is expected to provide. If we realize lat
 1. Message must contain verifiable authorship information.
 2. All messages published by a user (except later deleted ones) must be possible to trace without much difficulty.
 
+### Timestamps 
+The creation time of every message should have a way to verify. One way is using [bitcoin's block chain](http://en.wikipedia.org/wiki/Trusted_timestamping). However, I would prefer a way not depending on one specific thing. There could be many different ways to timestamp messages. Once some of the message are timestamped, though the mentioning relation between messages, it maybe possible to timestamp even all messages. 
+
 ### Copyright Licence
 1. The default licence is Creative Commons Attribution-ShareAlike License.
 
@@ -18,7 +21,7 @@ The following are the functions bitpub is expected to provide. If we realize lat
 1. Followers will be updated when new message is published by the user of an existing message is updated.
 
 ### Private message
-Private message can only be seen by selected users. We do not intend to support this kind of message at the moment (and maybe forever). The reasons are:
+Private message can only be seen by selected users. We do not intend to support this kind of message at the moment. The reasons are:
 * This kind of message has complete ZERO potential value to the whole public bitpub network.
 * With email, telephone and many other communication methods people can easily realize this function well. There is no advantage to use p2p network.
 * If one really wants to use a bitpub like p2p network for sending private messages. One can fork the bitpub protocol and add private message functionality and form a separate p2p network. Private messages are any way decoupled to the public network, so it does not make any difference to bitpub.
@@ -39,4 +42,3 @@ Private message can only be seen by selected users. We do not intend to support 
  * _Repost_ will up vote and let followers see the message.
  * _Save_ will up vote and save the message until deleted manually. This means: First, even no online user has this message cached you can still have it, forever. Second, as long as you are online you can always transfer this message to others.
 4. One can up vote a user which means up vote all message from the user automatically.
-
