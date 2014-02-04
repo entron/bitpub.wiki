@@ -25,16 +25,16 @@ The related drops field connect the drop with other drops. The ID of a drop is t
 "previous drops of the author" - at most 5 drops(?), maybe use Fibonacci number(?), say the previous 3 drops plus the 5th and 8th. I don't know whether this make sense, but I just feel that it is better than simple store the previous 5 - this information helps to build a time line of the author
 
 If the data is very big one can choose to split into multiple drops to facilitate transmission.In this case the follow types are mandatory: 
-"previous part" and "next drop" - similar as "previous drops of the author" maybe store up to 5 drops' ID
+"previous part", "next part" and "first part" - similar as "previous drops of the author" maybe store up to 5 drops' ID. "first part" can be used to test whether two drops belong to the same file.
 The following are optional 
 "parts index" -  a drop which includes list of ID of drops of all parts, like the torrent file in bittorrent protocol.
 
 If the drop is in reply to other drop then the following fields are mandatory.
 "comment" - the drop it directly comments.
-"root" - the root drop of the comment.
+"root" - the root drop of the comment. It can be used to check whether two drops belong to the same discussion.
 
 If the drop is a revision to a previous drop then the following fields are mandatory
 "previous version" 
-"first version" 
+"first version"  - It can be used to check whether two drops belong to the same file revision.
 
 If the drop cites or mentions other drops the IDs of those drops should listed as "reference" type.
