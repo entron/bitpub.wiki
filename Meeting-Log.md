@@ -1,6 +1,10 @@
 ## February 26th 2014
 * Setting up python environment.
+* Get the info_hash from the info dictionary in the .torrent file.
 * Connect to the tracker.
+However we received an error response from the server: 
+
+'d14:failure reason63:Requested download is not authorized for use with this tracker.e'
 
 ## February 18th 2014
 The first few meeting we will follow a very [nice tutorial](http://www.kristenwidman.com/blog/how-to-write-a-bittorrent-client-part-1/) about how to write a bittorrent protocol.
