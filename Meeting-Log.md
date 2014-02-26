@@ -1,4 +1,9 @@
+## February 26th 2014
+
+* Connect to the tracker.
+
 ## February 18th 2014
-* read the bittorrent specification
-* followed the tutorial steps mentioned in the wiki
-* used wireshark to sniff the bittorrent protocol (from loading a tracker file to the complete download of a file)
+The first few meeting we will follow a very [nice tutorial](http://www.kristenwidman.com/blog/how-to-write-a-bittorrent-client-part-1/) about how to write a bittorrent protocol.
+* read [bittorrent specification](https://wiki.theory.org/BitTorrentSpecification)
+* Use Wireshark to sniff the traffic of a bittorrent session (from loading a tracker file to the complete download of a file).
+* View a .torrent file in a text editor.
