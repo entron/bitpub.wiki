@@ -1,5 +1,5 @@
 ## February 26th 2014
-
+* Setting up python environment.
 * Connect to the tracker.
 
 ## February 18th 2014
