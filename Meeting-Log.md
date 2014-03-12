@@ -1,3 +1,8 @@
+## March 5th 2014
+* Parse the tracker response
+* Use twisted to start connect to peers
+
+
 ## February 26th 2014
 * Setting up python environment.
 * Get the info_hash from the info dictionary in the .torrent file.
