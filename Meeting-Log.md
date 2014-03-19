@@ -1,3 +1,6 @@
+## March 19th 2014
+The handshake with peer works now.
+
 ## March 12th 2014
 We discussed other interesting topics after we finished learning bit torrent protocol.
 We also discussed about the project time line. We decided to prefer to first implement enough of the bit torrent protocol to the point it can download a single torrent.
