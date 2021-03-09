@@ -2,7 +2,7 @@ Note that bitpub is still in the initial planning stage. Everything here is not 
 
 [Guideline](Guideline)
 
-[Basic Functionality](Basic Functionality)
+[Basic Functionality](Basic-Functionality)
 
 [Implementation](Implementation)
 
