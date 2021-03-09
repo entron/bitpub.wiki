@@ -6,6 +6,6 @@ Note that bitpub is still in the initial planning stage. Everything here is not 
 
 [Implementation](Implementation)
 
-[Related Projects and Technologies](Related Projects and Technologie)
+[Related Projects and Technologies](Related-Projects-and-Technologie)
 
 Legal Considerations
